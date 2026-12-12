@@ -36,34 +36,34 @@ ZiConnect brings direct messaging, group conversations, voice and video calls, a
 
 ---
 
-## Download ZiConnect for Android (`v1.0.4`)
+## Download ZiConnect for Android (`v1.0.5`)
 
 Download the official verified Android APK from the [**GitHub Releases**](https://github.com/ziuro/ZiConnect/releases/latest) page.
 
 | Property | Value |
 |---|---|
-| Release File | `ZiConnect-Android-v1.0.4.apk` |
-| Version | `1.0.4` (Build `2040`) |
+| Release File | `ZiConnect-Android-v1.0.5.apk` |
+| Version | `1.0.5` (Build `2052`) |
 | Package ID | `com.ziconnect.app` |
 | Supported Android Versions | Android 7.0+ (`minSdk 24` · `targetSdk 36`) |
 | Supported Architectures | `arm64-v8a`, `armeabi-v7a` |
-| Download Size | `33.93 MB` (`32.36 MiB` / `33,934,784` bytes) |
-| APK SHA-256 | `78bf4803ed085e8fed7baa99bb280cfd013395700e6a03acee32a4f601bc77a4` |
+| Download Size | `53.00 MB` (`50.54 MiB` / `52,998,350` bytes) |
+| APK SHA-256 | `72f78ff3fafeac8f9b4ef6845f05378496a505bbadf1f3d15eeef06609de4e70` |
 | Signing Certificate SHA-256 | `6b3cc745f2509580029a38e2a0aa531263ba21cd0a357d3510f95f22e9721b8a` |
 
-### What's New in `v1.0.4`
+### What's New in `v1.0.5`
 
-- **Actionable App Update Notifications:** Dedicated update notifications with **Update Now**, **What's New**, and **Remind Later** actions plus background update checks that surface new versions directly.
-- **Seamless In-App Upgrades & Browser Fallback:** Existing `v1.0.3` users can update directly in-app over their existing installation without losing chats or sessions, with an instant browser download fallback if sideload permission isn't granted.
-- **Group Invite Sharing, QR Codes & Universal Deep Links:** Share rich group invitation links (`https://ziconnect.ziuro.com/join/...`) and scannable QR codes across platforms, opening directly in the Android app or offering device-specific install/browser options when opened on desktop/iOS/browser.
-- **Expanded Group Permissions & Controls:** Full moderation, invite approval, media/poll restrictions, slow mode, and member permission settings on Group Permissions.
-- **Streamlined Creation & Profile Studio:** Guided Create Post & Daily Thoughts flows, balanced 5-tab bottom navigation, and cleaner 2-column Profile Posts management with per-post three-dot menus.
+- **WhatsApp-Speed Messaging & 4-State Ticks:** Instant optimistic message dispatch with local SQLCipher outbox caching, monotonic server message ordering, and clear clock / single tick / double tick / blue seen ticks.
+- **Reliable ZiConnect Incoming SIM Call Screen:** Eliminates foreground-service race conditions so ZiConnect's native incoming call screen appears reliably even when the app is closed or the screen is locked/off, without falling back to the secondary dialer.
+- **SIM Dialpad, DTMF & Caller ID Upgrades:** Volume-aware dialpad keypad tone controls, sustained in-call IVR DTMF pulses, immediate call-end notification/UI cleanup, unsaved phone-number caller display, and quick Message buttons on caller entries.
+- **Instant Call History & Calls Thoughts:** Offline-first local cache removes the blank launch delay on Calls, alongside Daily Thoughts integrated cleanly into the Calls screen.
+- **Story & Thoughts Studio:** Rich multi-layer template studio with text/image customization, moods, royalty-free audio previews, drafts, and export.
 
 ### Quick Install Steps
 
-1. Download **`ZiConnect-Android-v1.0.4.apk`** from [Releases](https://github.com/ziuro/ZiConnect/releases/latest) on your Android device (or tap **Update Now** in-app if you already have `v1.0.3` installed).
+1. Download **`ZiConnect-Android-v1.0.5.apk`** from [Releases](https://github.com/ziuro/ZiConnect/releases/latest) on your Android device (or tap **Update Now** from the in-app notification if you already have `v1.0.3` / `v1.0.4` installed).
 2. Open the downloaded file and allow **Install unknown apps** if prompted by Android.
-3. Tap **Install** (or **Update** if upgrading from `v1.0.3` or an earlier compatible direct build to preserve your local session and settings).
+3. Tap **Install** (or **Update** if upgrading from `v1.0.4` / `v1.0.3` or an earlier compatible direct build to preserve your local session and settings).
 
 ### Optional Desktop Verification
 
@@ -71,11 +71,11 @@ Verify the APK checksum and signing certificate before sideloading:
 
 ```bash
 # 1. Verify file checksum
-shasum -a 256 ZiConnect-Android-v1.0.4.apk
-# Expected: 78bf4803ed085e8fed7baa99bb280cfd013395700e6a03acee32a4f601bc77a4
+shasum -a 256 ZiConnect-Android-v1.0.5.apk
+# Expected: 72f78ff3fafeac8f9b4ef6845f05378496a505bbadf1f3d15eeef06609de4e70
 
 # 2. Verify APK signing certificate
-apksigner verify --verbose --print-certs ZiConnect-Android-v1.0.4.apk
+apksigner verify --verbose --print-certs ZiConnect-Android-v1.0.5.apk
 # Expected Signer #1 SHA-256: 6b3cc745f2509580029a38e2a0aa531263ba21cd0a357d3510f95f22e9721b8a
 ```
 
@@ -85,4 +85,5 @@ apksigner verify --verbose --print-certs ZiConnect-Android-v1.0.4.apk
 
 | Version | Build | APK File | SHA-256 | Release Page |
 |---|---|---|---|---|
+| `1.0.4` | `2040` | `ZiConnect-Android-v1.0.4.apk` (`33,934,784` bytes) | `78bf4803ed085e8fed7baa99bb280cfd013395700e6a03acee32a4f601bc77a4` | [v1.0.4](https://github.com/ziuro/ZiConnect/releases/tag/v1.0.4) |
 | `1.0.3` | `2039` | `ZiConnect-Android-v1.0.3.apk` (`33,830,880` bytes) | `122ba111eab70fe59bfa2f58c518fcd91be624a2dda2cc856f80884fc348143c` | [v1.0.3](https://github.com/ziuro/ZiConnect/releases/tag/v1.0.3) |
