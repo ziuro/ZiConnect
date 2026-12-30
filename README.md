@@ -3,9 +3,9 @@
 **One calm, private app for your Universal Digital Identity (`ZiName`), Smart Calling, End-to-End Encrypted Chat, 24-Hour Daily Thoughts, Verified Company Channels, and Truth-Checked Social Media.**
 
 🌐 **Live Web App & Public Directory:** [https://ziconnect.ziuro.com](https://ziconnect.ziuro.com)  
-📱 **Download Android App (`v1.0.8`):** [GitHub Latest Release](https://github.com/ziuro/ZiConnect/releases/latest) · [Web Download Page](https://ziconnect.ziuro.com/download)  
+📱 **Download Android App (`v1.1.2`):** [GitHub Latest Release](https://github.com/ziuro/ZiConnect/releases/latest) · [Web Download Page](https://ziconnect.ziuro.com/download)  
 📖 **Full Visual Guide & Documentation:** [https://ziconnect.ziuro.com/docs](https://ziconnect.ziuro.com/docs)  
-🪪 **Universal Identity Portal (ZiName):** [https://ziname.onrender.com](https://ziname.onrender.com)
+🪪 **Universal Identity Portal (ZiName):** [https://ziname.ziuro.com](https://ziname.ziuro.com)
 
 ---
 
@@ -92,7 +92,7 @@ Schools, clinics, banks, e-commerce brands, delivery teams, and neighborhood sho
 | **About ZiName Universal Identity** | [https://ziconnect.ziuro.com/about/ziname](https://ziconnect.ziuro.com/about/ziname) |
 | **Download Android App** | [https://ziconnect.ziuro.com/download](https://ziconnect.ziuro.com/download) |
 | **Web Sign In / Create Account** | [https://ziconnect.ziuro.com/login](https://ziconnect.ziuro.com/login) · [https://ziconnect.ziuro.com/signup](https://ziconnect.ziuro.com/signup) |
-| **ZiName Identity Portal** | [https://ziname.onrender.com](https://ziname.onrender.com) |
+| **ZiName Identity Portal** | [https://ziname.ziuro.com](https://ziname.ziuro.com) |
 | **Privacy Policy** | [https://ziconnect.ziuro.com/privacy](https://ziconnect.ziuro.com/privacy) |
 | **Terms of Service** | [https://ziconnect.ziuro.com/terms](https://ziconnect.ziuro.com/terms) |
 | **Community Guidelines** | [https://ziconnect.ziuro.com/community-guidelines](https://ziconnect.ziuro.com/community-guidelines) |
@@ -101,31 +101,34 @@ Schools, clinics, banks, e-commerce brands, delivery teams, and neighborhood sho
 
 ---
 
-## Download ZiConnect for Android (`v1.0.8` · Build `2080`)
+## Download ZiConnect for Android (`v1.1.2` · Build `2102`)
 
 Download the official signed Android APK from [**GitHub Releases**](https://github.com/ziuro/ZiConnect/releases/latest) or via [https://ziconnect.ziuro.com/download](https://ziconnect.ziuro.com/download).
 
 | Property | Value |
 |---|---|
-| Release File | `ZiConnect-Android-v1.0.8.apk` |
-| Version | `1.0.8` (Build `2080`) |
+| Direct APK File | `ZiConnect-Android-v1.1.2.apk` |
+| Play Store Bundle | `ZiConnect-Android-v1.1.2.aab` |
+| Version | `1.1.2` (Build `2102`) |
 | Package ID | `com.ziconnect.app` |
 | Supported Android Versions | Android 7.0+ (`minSdk 24` · `targetSdk 36`) |
 | Supported Architectures | `arm64-v8a`, `armeabi-v7a` |
-| Download Size | `54.09 MB` (`54,090,922` bytes) |
-| APK SHA-256 | `0999de79ec166f65069a338395a468604869c3f4f2f11ab4261f92a793667b18` |
+| Direct APK Size | `64.15 MB` (`64,148,268` bytes) |
+| APK SHA-256 | `d7d502b712471136ea10478860baafd08d03783551ccc642f64aa46e49db89db` |
+| Play AAB Size | `114.78 MB` (`114,782,603` bytes) |
+| AAB SHA-256 | `8b3bd53874172e681b8709b2ec923a10404b608cf6c4efee38213144f62a5b48` |
 | Signing Certificate SHA-256 | `6b3cc745f2509580029a38e2a0aa531263ba21cd0a357d3510f95f22e9721b8a` |
 
-### Highlights in `v1.0.8` (Build `2080`)
+### Highlights in `v1.1.2` (Build `2102`)
 
-- **Always-On E2EE Chat & History Recovery:** Offline message queuing, reliable key synchronization, and seamless self-history decryption across logins.
-- **Carrier Mobile Video Calls (ViLTE) & Group Calling:** Call over cellular video without mobile internet, add participants into group video calls, and long-press call buttons to switch smoothly between Cellular and Internet calls.
-- **Instant Launch Cache & Offline Caller ID:** Cached caller photos, names, and ZiNames display immediately even offline, alongside instant theme loading (`System`, `Light`, `Dark`) and Google Drive call-history backup.
-- **Simple Phone Onboarding & Clean Settings:** Quick phone-number signup, clean low-clutter Settings, and direct Connected Apps privacy controls.
+- **Call Privacy & Clean Call Settings:** Control who can call you by ZiName (Contacts, Followers, Approved, or Anyone) alongside a streamlined Call Settings experience.
+- **Unified Create Flow & Video Thumbnails:** Tap `+` to jump straight into gallery access, switch smoothly between Post, Thought, and Reel, choose custom or video-frame thumbnails, and view compact feed cards with **View more**.
+- **Smarter Real-Time Notifications:** Rich media previews for follower/contact Post & Thought uploads, interactive brand/application messages, and Contact Joined alerts with direct **Message** and **Follow** actions.
+- **ZiName Auth & Stability:** Updated ZiName authentication, identity verification, security protections, and overall performance.
 
 ### Quick Install Steps
 
-1. Download **`ZiConnect-Android-v1.0.8.apk`** from [**Latest Releases**](https://github.com/ziuro/ZiConnect/releases/latest) on your Android device (or tap **Update Now** inside the app notification if upgrading from an earlier release).
+1. Download **`ZiConnect-Android-v1.1.2.apk`** from [**Latest Releases**](https://github.com/ziuro/ZiConnect/releases/latest) on your Android device (or tap **Update on Play Store** / **Update Now** inside the app notification if upgrading from an earlier release).
 2. Open the downloaded APK and allow **Install unknown apps** if prompted by Android.
 3. Tap **Install** (or **Update** to preserve your existing login, messages, and settings).
 
@@ -133,11 +136,14 @@ Download the official signed Android APK from [**GitHub Releases**](https://gith
 
 ```bash
 # Verify file integrity (SHA-256)
-shasum -a 256 ZiConnect-Android-v1.0.8.apk
-# Expected: 0999de79ec166f65069a338395a468604869c3f4f2f11ab4261f92a793667b18
+shasum -a 256 ZiConnect-Android-v1.1.2.apk
+# Expected: d7d502b712471136ea10478860baafd08d03783551ccc642f64aa46e49db89db
+
+shasum -a 256 ZiConnect-Android-v1.1.2.aab
+# Expected: 8b3bd53874172e681b8709b2ec923a10404b608cf6c4efee38213144f62a5b48
 
 # Verify official ZiConnect signing certificate
-apksigner verify --verbose --print-certs ZiConnect-Android-v1.0.8.apk
+apksigner verify --verbose --print-certs ZiConnect-Android-v1.1.2.apk
 # Expected Signer #1 SHA-256: 6b3cc745f2509580029a38e2a0aa531263ba21cd0a357d3510f95f22e9721b8a
 ```
 
@@ -145,6 +151,10 @@ apksigner verify --verbose --print-certs ZiConnect-Android-v1.0.8.apk
 
 | Version | Build | APK File | SHA-256 | Release Page |
 |---|---|---|---|---|
+| `1.1.1` | `2101` | `ZiConnect-Android-v1.1.1.apk` (`63,439,880` bytes) | `c6e871f9542fad5b05969af94ae7c2928a90099b238a1587fa4fb746c26ebcb6` | [v1.1.1](https://github.com/ziuro/ZiConnect/releases/tag/v1.1.1) |
+| `1.1.0` | `2100` | `ZiConnect-Android-v1.1.0.apk` (`63,273,608` bytes) | `91fe3d6e7d04c8560d633f4f23c59c0a019e1f8d974a716c9678c9df1e5f8dae` | [v1.1.0](https://github.com/ziuro/ZiConnect/releases/tag/v1.1.0) |
+| `1.0.9` | `2090` | `ZiConnect-Android-v1.0.9.apk` (`57,940,295` bytes) | `634d36ed03a3f92ac149f67c6497da19777eeab87241fb6080dc839d4a4b81a3` | [v1.0.9](https://github.com/ziuro/ZiConnect/releases/tag/v1.0.9) |
+| `1.0.8` | `2080` | `ZiConnect-Android-v1.0.8.apk` (`54,090,922` bytes) | `0999de79ec166f65069a338395a468604869c3f4f2f11ab4261f92a793667b18` | [v1.0.8](https://github.com/ziuro/ZiConnect/releases/tag/v1.0.8) |
 | `1.0.6` | `2060` | `ZiConnect-Android-v1.0.6.apk` (`53,510,314` bytes) | `88d83c531964aea356d4237204e8b38131c1657548240cd87d0beca2d04f00ec` | [v1.0.6](https://github.com/ziuro/ZiConnect/releases/tag/v1.0.6) |
 | `1.0.5` | `2053` | `ZiConnect-Android-v1.0.5.apk` (`56,061,286` bytes) | `78a3badf93ffa95b2407c648dfc321808df26aa4f3fc7af460c4a2c79b00d81b` | [v1.0.5-build2053](https://github.com/ziuro/ZiConnect/releases/tag/v1.0.5-build2053) |
 | `1.0.5` | `2052` | `ZiConnect-Android-v1.0.5.apk` (`52,998,350` bytes) | `72f78ff3fafeac8f9b4ef6845f05378496a505bbadf1f3d15eeef06609de4e70` | [v1.0.5](https://github.com/ziuro/ZiConnect/releases/tag/v1.0.5) |
